@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there 👋 I'm Pbx
 
-<!--
-**Pbxiong/pbxiong** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student | 💻 Learning Cybersecurity |  Crochetting Entusiast
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+- 📚 Currently studying **too much for my brian to comprehend**
+- 🧠 Interested in **sleeping**
+- ✍️ I enjoy **step-by-step explanations** for complex topics
+- 🧶 Creative on the side: crochet & design projects
+
+---
+
+## 🔧 Skills & Tools
+- Languages: cpp, c, http
+- Tools: Git, GitHub, VS Code
+  
+---
+
+## 🌱 Currently Learning
+- How GitHub works
+---
+⭐ *Thanks for visiting my profile!*
